@@ -1,5 +1,9 @@
 # gh-mirror-get
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/xianjinas/gh-mirror-get/blob/main/LICENSE)
+[![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org)
+[![tests](https://github.com/xianjinas/gh-mirror-get/actions/workflows/tests.yml/badge.svg)](https://github.com/xianjinas/gh-mirror-get/actions/workflows/tests.yml)
+
 > 一条命令，把 GitHub Release 资产走「当前最快的镜像」下载下来，并做 SHA256 校验。
 > A tiny CLI that downloads GitHub release assets through the fastest mirror, with SHA256 verification.
 
