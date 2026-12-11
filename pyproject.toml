@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gh-mirror-get"
+version = "0.1.0"
+description = "Download GitHub release assets via the fastest mirror, with SHA256 verification."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "xianjinas" }]
+keywords = ["github", "mirror", "download", "release", "china", "gh-proxy"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Utilities",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = []
+
+[project.scripts]
+gh-mirror-get = "gh_mirror_get.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/xianjinas/gh-mirror-get"
+
+[tool.setuptools.packages.find]
+where = ["src"]
